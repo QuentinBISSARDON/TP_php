@@ -34,10 +34,10 @@ include_once 'fragments/header.php';
     <label for="search">Barre de recherche</label>
     <input type="text" id="search" name="search" value="<?= ($recherche) ?>">
     <?php if ($jour !== ''): ?>
-        <input name="jour" value="<?= ($jour) ?>">
+        <input type="hidden" name="jour" value="<?= ($jour) ?>">
     <?php endif; ?>
     <?php if ($dispo !== ''): ?>
-        <input name="dispo" value="<?= ($dispo) ?>">
+        <input type="hidden" name="dispo" value="<?= ($dispo) ?>">
     <?php endif; ?>
     <input type="submit" value="Rechercher">
 </form>
