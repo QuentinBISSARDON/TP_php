@@ -11,11 +11,11 @@ $messageFiltre = '';
 
 if ($jour === '' || $jour === '1' || $jour === '2') {
     foreach ($cours as $exercice) {
-        $bonJour = ($jour === '' || (int) $jour === $exercice['jour']);
-        $passeDispo = ($dispo !== '1' || placesRestantes($exercice) > 0);
-        $passeRecherche = correspondRecherche($exercice, $recherche);
+        $jourCorrect = ($jour === '' || (int) $jour === $exercice['jour']);
+        $placesDispo = ($dispo !== '1' || placesRestantes($exercice) > 0);
+        $Recherche = correspondRecherche($exercice, $recherche);
 
-        if ($bonJour && $passeDispo && $passeRecherche) {
+        if ($jourCorrect && $placesDispo && $Recherche) {
             $matiereFiltre[] = $exercice;
         }
     }
